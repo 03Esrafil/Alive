@@ -41,3 +41,9 @@ dist/
 # OS Specific
 .DS_Store
 Thumbs.db
+
+# Ruby / CocoaPods Vendor
+vendor/
+vendor/bundle/
+.bundle/
+Gemfile.lock
