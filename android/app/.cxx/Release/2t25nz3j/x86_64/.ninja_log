@@ -1,0 +1,20 @@
+# ninja log v5
+0	7	0	/Users/esrafilmallick/Desktop/Alive/app/android/app/.cxx/Release/2t25nz3j/x86_64/CMakeFiles/cmake.verify_globs	c8940200cc352f9
+1	1512	1784996636620461309	RNBootSplashSpec_autolinked_build/CMakeFiles/react_codegen_RNBootSplashSpec.dir/react/renderer/components/RNBootSplashSpec/States.cpp.o	1174022660f18b18
+2	3147	1784996638245333225	rnreanimated_autolinked_build/CMakeFiles/react_codegen_rnreanimated.dir/react/renderer/components/rnreanimated/ShadowNodes.cpp.o	eec16c9cd7504213
+1	1686	1784996636794698705	rnreanimated_autolinked_build/CMakeFiles/react_codegen_rnreanimated.dir/react/renderer/components/rnreanimated/EventEmitters.cpp.o	29aa15f179d61a77
+1	3161	1784996638263831411	RNBootSplashSpec_autolinked_build/CMakeFiles/react_codegen_RNBootSplashSpec.dir/react/renderer/components/RNBootSplashSpec/ComponentDescriptors.cpp.o	a5794aabe97ab94b
+1	2505	1784996637611378584	RNBootSplashSpec_autolinked_build/CMakeFiles/react_codegen_RNBootSplashSpec.dir/RNBootSplashSpec-generated.cpp.o	ae4c16c8785f2259
+1	2662	1784996637768924795	RNBootSplashSpec_autolinked_build/CMakeFiles/react_codegen_RNBootSplashSpec.dir/react/renderer/components/RNBootSplashSpec/Props.cpp.o	6e8f94eb7e1ce0ac
+1	2821	1784996637925972797	CMakeFiles/appmodules.dir/OnLoad.cpp.o	5fe976a3fdeb1991
+1	1675	1784996636782927318	RNBootSplashSpec_autolinked_build/CMakeFiles/react_codegen_RNBootSplashSpec.dir/react/renderer/components/RNBootSplashSpec/EventEmitters.cpp.o	d13bdc312692de8b
+1676	3862	1784996638969131045	rnreanimated_autolinked_build/CMakeFiles/react_codegen_rnreanimated.dir/rnreanimated-generated.cpp.o	28b2a3993121c98e
+2	3555	1784996638660825922	rnreanimated_autolinked_build/CMakeFiles/react_codegen_rnreanimated.dir/react/renderer/components/rnreanimated/Props.cpp.o	ffd447d62afa53ae
+1	3210	1784996638315912967	RNBootSplashSpec_autolinked_build/CMakeFiles/react_codegen_RNBootSplashSpec.dir/react/renderer/components/RNBootSplashSpec/ShadowNodes.cpp.o	478e159918c2e343
+1515	2985	1784996638094508270	rnreanimated_autolinked_build/CMakeFiles/react_codegen_rnreanimated.dir/react/renderer/components/rnreanimated/States.cpp.o	532706c337171975
+7	132	1785028983451485775	build.ninja	7c7f2ee6247f2219
+0	4	0	clean	6eae4573892bd18c
+1	3219	1784996638325295602	rnreanimated_autolinked_build/CMakeFiles/react_codegen_rnreanimated.dir/react/renderer/components/rnreanimated/ComponentDescriptors.cpp.o	95b12c781e3321e
+7	121	1785028983451485775	build.ninja	7c7f2ee6247f2219
+0	7	0	/Users/esrafilmallick/Desktop/Alive/app/android/app/.cxx/Release/2t25nz3j/x86_64/CMakeFiles/cmake.verify_globs	c8940200cc352f9
+0	4	0	clean	6eae4573892bd18c

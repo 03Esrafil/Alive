@@ -1,0 +1,10 @@
+{
+    "cSpell.words": [
+        "bootsplash"
+    ],
+    "java.project.exclusion": [
+    "**/node_modules/**",
+    "**/.gradle/**"
+  ],
+  "java.import.gradle.enabled": false
+}

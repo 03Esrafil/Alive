@@ -1,0 +1,4 @@
+/Users/esrafilmallick/Desktop/Alive/app/android/app/.cxx/Debug/1u5m6g3n/x86/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/foo.dir
+/Users/esrafilmallick/Desktop/Alive/app/android/app/.cxx/Debug/1u5m6g3n/x86/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/boo.dir
+/Users/esrafilmallick/Desktop/Alive/app/android/app/.cxx/Debug/1u5m6g3n/x86/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/edit_cache.dir
+/Users/esrafilmallick/Desktop/Alive/app/android/app/.cxx/Debug/1u5m6g3n/x86/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/rebuild_cache.dir
